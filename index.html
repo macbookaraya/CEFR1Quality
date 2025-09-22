@@ -65,13 +65,16 @@
 <body class="p-4 md:p-8">
     <div class="max-w-7xl mx-auto">
         <header class="text-center mb-8">
-             <div class="flex justify-center items-center space-x-4 md:space-x-6 mb-4">
+             <div class="flex justify-center items-center space-x-6 md:space-x-8 mb-6">
                 <img src="https://img2.pic.in.th/pic/1297132fc55329cd5.png" alt="เลย1" class="h-20 md:h-24">
-                <img src="https://img5.pic.in.th/file/secure-sv1/logo8bc9b09ca6b5f415.png" alt="1 อำเภอ 1 โรงเรียนคุณภาพ" class="h-20 md:h-24">
                 <img src="https://img5.pic.in.th/file/secure-sv1/988bb5d5d51ef22229c054193a2771de.png" alt="สพฐ" class="h-20 md:h-24">
+                <img src="https://img5.pic.in.th/file/secure-sv1/logo8bc9b09ca6b5f415.png" alt="1 อำเภอ 1 โรงเรียนคุณภาพ" class="h-20 md:h-24">
             </div>
-            <h1 class="text-3xl md:text-4xl font-bold text-slate-800">แดชบอร์ดสรุปผลการทดสอบ CEFR</h1>
-            <p class="text-lg md:text-xl text-slate-600 mt-2">โครงการ 1 อำเภอ 1 โรงเรียนคุณภาพ สพป.เลย เขต 1</p>
+            <h1 class="text-2xl md:text-3xl font-bold text-slate-800 leading-tight">
+                รายงานผลการทดสอบความสามารถทางภาษาอังกฤษตามกรอบมาตรฐาน CEFR <br>
+                <span class="text-xl md:text-2xl font-medium text-slate-700">โครงการ 1 อำเภอ 1 โรงเรียนคุณภาพ</span><br>
+                <span class="text-lg md:text-xl font-normal text-slate-600">สำนักงานเขตพื้นที่การศึกษาประถมศึกษาเลย เขต 1</span>
+            </h1>
         </header>
         
         <!-- Navigation -->
@@ -149,6 +152,10 @@
                 </div>
             </div>
         </div>
+        <footer class="mt-12 py-4 text-center text-sm text-slate-500">
+            <p>พัฒนาโดย กลุ่มนิเทศ ติดตามและประเมินผลการจัดการศึกษา</p>
+            <p>สำนักงานเขตพื้นที่การศึกษาประถมศึกษาเลย เขต 1</p>
+        </footer>
     </div>
 
 <script>
@@ -495,6 +502,7 @@
 
         const stats = calculateStats(data.overall);
         const topModes = getTopModes(data.overall);
+        const viewContainer = document.createElement('div');
 
         const topModesHTML = topModes.map((mode, index) => `
             <div class="p-3 bg-indigo-50 rounded-lg">
@@ -538,7 +546,6 @@
                </div>`
             : '';
 
-        const viewContainer = document.createElement('div');
         viewContainer.innerHTML = `
             <div class="card p-4 md:p-6 mb-10 border-l-4 border-indigo-600">
                 <div class="border-b-2 border-slate-100 pb-4 mb-4">
